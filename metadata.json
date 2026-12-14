@@ -1,0 +1,6 @@
+{
+  "name": "RetailOps KPI & Monitoring Hub",
+  "description": "Highfield-inspired Google Apps Script (GAS) Retail Sales Monitoring & Daily KPI Activity Portal for SM, SL, and SMT roles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
